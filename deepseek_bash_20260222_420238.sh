@@ -1,0 +1,1 @@
+sudo journalctl -u support-bot -f

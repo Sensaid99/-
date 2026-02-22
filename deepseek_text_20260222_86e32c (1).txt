@@ -1,0 +1,7 @@
+support-bot/
+├── bot.py
+├── config.py
+├── database.py
+├── requirements.txt
+├── .env
+└── README.md
